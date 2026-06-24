@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+	</head>
+	<body>
+		<sdpi-item label="Title">
+			<sdpi-textfield setting="title" placeholder="LCD title (e.g. Aircon)"></sdpi-textfield>
+		</sdpi-item>
+
+		<sdpi-item label="Rotate right ⟳">
+			<sdpi-textfield setting="cmdRight" placeholder="command on clockwise"></sdpi-textfield>
+		</sdpi-item>
+
+		<sdpi-item label="Rotate left ⟲">
+			<sdpi-textfield setting="cmdLeft" placeholder="command on counter-clockwise"></sdpi-textfield>
+		</sdpi-item>
+
+		<sdpi-item label="Press ⏷">
+			<sdpi-textfield setting="cmdPush" placeholder="command on dial press"></sdpi-textfield>
+		</sdpi-item>
+
+		<sdpi-item label="Status (on appear)">
+			<sdpi-textfield setting="cmdStatus" placeholder="command to populate LCD value"></sdpi-textfield>
+		</sdpi-item>
+
+		<sdpi-item label="Show stdout on LCD">
+			<sdpi-checkbox setting="showStdout" checked></sdpi-checkbox>
+		</sdpi-item>
+
+		<sdpi-item label="Debounce (ms)">
+			<sdpi-textfield setting="debounceMs" placeholder="300"></sdpi-textfield>
+		</sdpi-item>
+
+		<sdpi-item>
+			<sdpi-item-value>
+				Commands run via the shell. Rotation is debounced; the net tick count is
+				exposed to the command as <code>$KNOBCTL_TICKS</code> /
+				<code>$KNOBCTL_DELTA</code>, and the event type as
+				<code>$KNOBCTL_EVENT</code>.
+			</sdpi-item-value>
+		</sdpi-item>
+	</body>
+</html>

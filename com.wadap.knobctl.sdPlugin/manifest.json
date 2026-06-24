@@ -1,0 +1,55 @@
+{
+	"Name": "knobctl",
+	"Version": "0.1.0.0",
+	"Author": "wadap",
+	"Actions": [
+		{
+			"Name": "Command Dial",
+			"UUID": "com.wadap.knobctl.dial",
+			"Icon": "imgs/actions/dial/icon",
+			"Tooltip": "Run shell commands on dial rotate / press, and show output on the LCD.",
+			"PropertyInspectorPath": "ui/dial.html",
+			"Controllers": [
+				"Encoder"
+			],
+			"Encoder": {
+				"layout": "$B1",
+				"TriggerDescription": {
+					"Rotate": "Adjust",
+					"Push": "Run",
+					"Touch": ""
+				}
+			},
+			"States": [
+				{
+					"Image": "imgs/actions/dial/key",
+					"TitleAlignment": "middle"
+				}
+			]
+		}
+	],
+	"Category": "knobctl",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Assign shell commands to Stream Deck+ dial rotate / press and show command output on the touchscreen.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24",
+		"Debug": "enabled"
+	},
+	"UUID": "com.wadap.knobctl"
+}
