@@ -7,7 +7,7 @@
 	"type": "module",
 	"scripts": {
 		"build": "rollup -c",
-		"watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.wadap.knobctl\""
+		"watch": "rollup -c -w --watch.onEnd=\"streamdeck restart jp.wadap.knobctl\""
 	},
 	"devDependencies": {
 		"@elgato/cli": "^1.7.4",

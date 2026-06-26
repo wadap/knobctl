@@ -5,7 +5,7 @@
 	"Actions": [
 		{
 			"Name": "Command Dial",
-			"UUID": "com.wadap.knobctl.dial",
+			"UUID": "jp.wadap.knobctl.dial",
 			"Icon": "imgs/actions/dial/icon",
 			"Tooltip": "Run shell commands on dial rotate / press, and show output on the LCD.",
 			"PropertyInspectorPath": "ui/dial.html",
@@ -51,5 +51,5 @@
 		"Version": "24",
 		"Debug": "enabled"
 	},
-	"UUID": "com.wadap.knobctl"
+	"UUID": "jp.wadap.knobctl"
 }

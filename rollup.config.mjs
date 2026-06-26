@@ -6,7 +6,7 @@ import path from "node:path";
 import url from "node:url";
 
 const isWatching = !!process.env.ROLLUP_WATCH;
-const sdPlugin = "com.wadap.knobctl.sdPlugin";
+const sdPlugin = "jp.wadap.knobctl.sdPlugin";
 
 /**
  * @type {import('rollup').RollupOptions}

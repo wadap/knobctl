@@ -30,8 +30,8 @@ cd knobctl
 npm install
 npm run build
 # Link the built plugin into Stream Deck, then (re)start it:
-npx @elgato/cli link com.wadap.knobctl.sdPlugin
-npx @elgato/cli restart com.wadap.knobctl
+npx @elgato/cli link jp.wadap.knobctl.sdPlugin
+npx @elgato/cli restart jp.wadap.knobctl
 ```
 
 Then in the Stream Deck app, find **knobctl → Command Dial** and drag it onto a
@@ -80,7 +80,7 @@ steps at once, and they print the new temperature — which appears on the LCD.
 npm run watch   # rebuild + restart the plugin on change
 ```
 
-Logs are written to `com.wadap.knobctl.sdPlugin/logs/`.
+Logs are written to `jp.wadap.knobctl.sdPlugin/logs/`.
 
 ## License
 

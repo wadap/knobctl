@@ -39,7 +39,7 @@ const MAX_BUFFER = 1024 * 1024;
 const DEFAULT_TITLE = "knobctl";
 const DEFAULT_DEBOUNCE_MS = 300;
 
-@action({ UUID: "com.wadap.knobctl.dial" })
+@action({ UUID: "jp.wadap.knobctl.dial" })
 export class CommandDial extends SingletonAction<DialSettings> {
 	readonly #states = new Map<string, DialState>();
 
